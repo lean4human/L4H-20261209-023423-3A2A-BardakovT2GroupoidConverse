@@ -9,5 +9,38 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-023423-3A2A-BardakovT2GroupoidConverse",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(X\\) be a set and write \\([x,y,z]\\) for a ternary operation on \\(X\\) such that \\(R(x,y,z)=(x,[x,y,z],z)\\) is an elementary 2-solution of the set-theoretic tetrahedron equation. Must there exist four binary operations \\(\\ast,\\circ,/,\\cdot\\) on \\(X\\) that make \\(X\\) a second tetrahedral 4-groupoid (\\(T_2\\)-groupoid) and recover this solution via\n\\[\n[x,y,z]=x\\cdot(y\\circ z)\\qquad(x,y,z\\in X)?\n\\]",
+          "title": "Do all elementary 2-solutions come from second tetrahedral 4-groupoids?",
+          "value": "This asks whether four binary operations satisfying five identities describe every elementary 2-solution on its original set."
+        },
+        "zh": {
+          "statement": "设 \\(X\\) 是一个集合，\\([x,y,z]\\) 是 \\(X\\) 上的三元运算，且 \\(R(x,y,z)=(x,[x,y,z],z)\\) 是集论四面体方程的二类初等解。\\(X\\) 上是否总存在四个二元运算 \\(\\ast,\\circ,/,\\cdot\\)，使 \\(X\\) 成为第二类四面体四元群胚（\\(T_2\\)-群胚），并通过下式恢复给定的解？\n\\[\n[x,y,z]=x\\cdot(y\\circ z)\\qquad(x,y,z\\in X).\n\\]",
+          "title": "每个二类初等解都来自第二类四面体四元群胚吗？",
+          "value": "此问考察满足五条公理的四个二元运算，能否在原集合上描述每个二类初等解。"
+        }
+      },
+      "source": {
+        "authors": [
+          "V. G. Bardakov",
+          "B. B. Chuzhinov",
+          "I. A. Emelyanenkov",
+          "M. E. Ivanov",
+          "T. A. Kozlovskaya",
+          "V. E. Leshkov"
+        ],
+        "locator": "arXiv:2206.08906v1, §9.3, p. 40, unnumbered question immediately after Proposition 9.10. The elementary 2-solution identity is in Corollary 9.3, Eq. (9.1.1), p. 38.",
+        "path": "README.md",
+        "prior_credit": "In Proposition 9.10, Bardakov et al. prove that every second tetrahedral 4-groupoid gives an elementary 2-solution. Under the hypotheses on a distinguished element and a unary map in Proposition 9.11, they prove that the four prescribed operations satisfy the groupoid axioms. Question 9.12 asks separately about recovery by those particular operations.",
+        "revision": "dcabc41011fbe3dd76d8114f624e9d33de07df48",
+        "sha256": "f53fec3f68acde346194dd20394d1ff22744c9d603933dff210564cca28d9394"
+      },
+      "state": "preparing",
+      "target_digest": "72dfd9baae2bf27fe229127379261105ae0affaf2b75bad073db455861ee0752"
+    }
+  }
 }

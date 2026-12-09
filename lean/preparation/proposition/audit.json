@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+      "clause": "elementary2",
+      "conclusion": "Corollary 9.3 gives the displayed identity as an equivalent hypothesis after renaming its variables t, p, q to a, b, c.",
+      "definitions": "The middle coordinate of R(x,y,z) = (x,[x,y,z],z) is the total ternary operation t.",
+      "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+      "hypotheses": "The map satisfies the set-theoretic tetrahedron equation.",
+      "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+      "quantifiers": "All six variables range independently over the single carrier X.",
+      "scope_and_credit": "Equation (9.1.1) in arXiv:2206.08906v1, p. 38. Corollary 9.3 is credited to the six authors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+      "clause": "left-distributivity",
+      "conclusion": "Left application of dot by x distributes over star, with x fixed in both factors.",
+      "definitions": "The symbol dot is the paper's multiplication and star is the displayed binary operation on y and z.",
+      "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+      "hypotheses": "The four witnesses are total binary operations on X.",
+      "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+      "quantifiers": "For every x, y and z on the same carrier X.",
+      "scope_and_credit": "Identity 1 immediately above Proposition 9.10 in §9.3, p. 40 of arXiv:2206.08906v1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+      "clause": "right-distributivity",
+      "conclusion": "The map taking an input to its slash by z preserves circ, as required by the second axiom.",
+      "definitions": "The symbol slash denotes the operation /, and circ denotes the binary operation ◦.",
+      "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+      "hypotheses": "The four witnesses are total binary operations on X.",
+      "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+      "quantifiers": "For every x, y and z on the same carrier X.",
+      "scope_and_credit": "Identity 2 immediately above Proposition 9.10 in §9.3, p. 40 of arXiv:2206.08906v1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+      "clause": "interchange",
+      "conclusion": "The right side pairs (x,z) and (y,w) with circ, then applies star to the two results.",
+      "definitions": "The two inner operators on the left are star, and those on the right are circ.",
+      "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+      "hypotheses": "The four witnesses are total binary operations on X.",
+      "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+      "quantifiers": "For every x, y, z and w on the same carrier X.",
+      "scope_and_credit": "Identity 3 immediately above Proposition 9.10 in §9.3, p. 40 of arXiv:2206.08906v1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+      "clause": "mixed-associativity",
+      "conclusion": "Slashing the result of dot by z equals applying dot to x and slash y z.",
+      "definitions": "The symbol dot denotes the paper's multiplication while slash denotes the operation /.",
+      "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+      "hypotheses": "The four witnesses are total binary operations on X.",
+      "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+      "quantifiers": "For every x, y and z on the same carrier X.",
+      "scope_and_credit": "Identity 4 immediately above Proposition 9.10 in §9.3, p. 40 of arXiv:2206.08906v1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+      "clause": "two-factorizations",
+      "conclusion": "The same ternary operation is expressed by the two composites in the fifth groupoid axiom.",
+      "definitions": "The operation slash is applied to star x y and z, while dot is applied to x and circ y z.",
+      "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+      "hypotheses": "The four witnesses are total binary operations on X.",
+      "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+      "quantifiers": "For every x, y and z on the same carrier X.",
+      "scope_and_credit": "Identity 5 immediately above Proposition 9.10 in §9.3, p. 40 of arXiv:2206.08906v1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+      "clause": "universal-converse",
+      "conclusion": "The witnesses form a second tetrahedral 4-groupoid and recover the given solution.",
+      "definitions": "IsT2Groupoid conjoins exactly the five displayed identities.",
+      "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+      "hypotheses": "The full elementary 2-solution identity is the hypothesis on t.",
+      "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+      "quantifiers": "For every carrier X and total ternary operation t on X, the witnesses are existentially quantified binary operations on that same carrier.",
+      "scope_and_credit": "The unnumbered p. 40 question follows Proposition 9.10. Its formalized converse allows every choice of four operations. Proposition 9.11 and Question 9.12 address the construction from a chosen element and unary map.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+      "clause": "recover-given-solution",
+      "conclusion": "The ternary operation is recovered pointwise. The first and third coordinates of both maps are x and z.",
+      "definitions": "Proposition 9.10 sends the four operations to the elementary 2-solution with middle coordinate dot x (circ y z).",
+      "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+      "hypotheses": "The same witnesses satisfy the five groupoid axioms.",
+      "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+      "quantifiers": "For each witness, the equality holds for every x, y and z in the original X.",
+      "scope_and_credit": "The factorization is explicitly the rule of Proposition 9.10 on p. 40. Question 9.12 on p. 41 asks about the same equality for the particular witnesses of Proposition 9.11.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f38082eade816f79ab3c234657f1cd19e61a46b9d3cb5ba6eda8f3ee98e2c019",
+  "repository": "lean4human/L4H-20261209-023423-3A2A-BardakovT2GroupoidConverse",
+  "reviewer_operation": "site-review-YXrKIkg9TKr-G1FwJnzPbHyfuvN484tA462lFYeBal8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The submitted English and Chinese statements, frozen manuscript, formal target, and paper agree on the quantified carrier, the elementary hypothesis, all five groupoid axioms and same-carrier recovery. The p. 40 question refers to the immediately preceding construction, whose resulting middle coordinate is x · (y ◦ z). Recovery gives the converse its mathematical content. Four first projections already satisfy the axioms on any carrier regardless of t. The paper credits the forward construction and the axioms for its conditional construction separately. The fixed source is the 17 June 2022 arXiv v1.",
+  "source_digest": "f53fec3f68acde346194dd20394d1ff22744c9d603933dff210564cca28d9394",
+  "target_id": "proposition"
+}

@@ -24,6 +24,30 @@
           "value": "此问考察满足五条公理的四个二元运算，能否在原集合上描述每个二类初等解。"
         }
       },
+      "review": {
+        "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+        "correspondence": {
+          "conclusion": "Four total binary operations on the same X satisfy the five axioms and give t x y z = dot x (circ y z) for all x, y, z.",
+          "correspondence": "The Lean names star, circ, slash and dot track the four symbols in the order of the paper. The six variables in Corollary 9.3 are renamed in the hypothesis. Recovery of the map reduces to equality of its middle coordinate.",
+          "definitions": "The fixed manuscript gives a ternar, the second type of elementary tetrahedron solution, and a second tetrahedral 4-groupoid with its five identities.",
+          "hypotheses": "The ternary t must satisfy Equation (9.1.1). There is no prescribed carrier size, basepoint, bijectivity condition or inverse map.",
+          "reviewer": "site-review-YXrKIkg9TKr-G1FwJnzPbHyfuvN484tA462lFYeBal8",
+          "scope": "The target uses the converse of Proposition 9.10 on p. 40 at the arXiv v1 version. Proposition 9.11 on p. 41 supplies particular operations under additional hypotheses. Question 9.12 explicitly asks for recovery using those operations.",
+          "source_statement": "In §9.3, p. 40, Bardakov, Chuzinov, Emel’yanenkov, Ivanov, Kozlovskaya and Leshkov define second tetrahedral 4-groupoids and ask the unnumbered converse of Proposition 9.10. Corollary 9.3 on p. 38 gives the elementary 2-solution identity."
+        },
+        "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+        "domains": "The Lean carrier is Type u. The input ternary operation and each of the four witness operations is total on the same carrier.",
+        "evidence": {
+          "audit_sha256": "a5434df83f59b4ca47aeb2a7bdd968190d15b3c19dad011101d3c8eddce6bcb9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f38082eade816f79ab3c234657f1cd19e61a46b9d3cb5ba6eda8f3ee98e2c019"
+        },
+        "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+        "preparer": "site-publication-dcabc41011fbe3dd76d8114f624e9d33de07df48",
+        "reviewer": "site-review-YXrKIkg9TKr-G1FwJnzPbHyfuvN484tA462lFYeBal8",
+        "source_sha256": "f53fec3f68acde346194dd20394d1ff22744c9d603933dff210564cca28d9394",
+        "target_digest": "72dfd9baae2bf27fe229127379261105ae0affaf2b75bad073db455861ee0752"
+      },
       "source": {
         "authors": [
           "V. G. Bardakov",
@@ -39,7 +63,7 @@
         "revision": "dcabc41011fbe3dd76d8114f624e9d33de07df48",
         "sha256": "f53fec3f68acde346194dd20394d1ff22744c9d603933dff210564cca28d9394"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "72dfd9baae2bf27fe229127379261105ae0affaf2b75bad073db455861ee0752"
     }
   }

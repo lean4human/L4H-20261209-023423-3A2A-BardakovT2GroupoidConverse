@@ -1,0 +1,122 @@
+{
+  "clauses": [
+    {
+      "excerpt": "[[x,y,z],[x,a,b],c]=[x,[y,a,c],[z,b,c]]",
+      "id": "elementary2",
+      "lean_fragment": "∀ x y z a b c, t (t x y z) (t x a b) c = t x (t y a c) (t z b c)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x\\cdot(y\\ast z)&=(x\\cdot y)\\ast(x\\cdot z)",
+      "id": "left-distributivity",
+      "lean_fragment": "∀ x y z, dot x (star y z) = star (dot x y) (dot x z)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(x\\circ y)/z&=(x/z)\\circ(y/z)",
+      "id": "right-distributivity",
+      "lean_fragment": "∀ x y z, slash (circ x y) z = circ (slash x z) (slash y z)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(x\\ast y)\\circ(z\\ast w)&=(x\\circ z)\\ast(y\\circ w)",
+      "id": "interchange",
+      "lean_fragment": "∀ x y z w, circ (star x y) (star z w) = star (circ x z) (circ y w)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(x\\cdot y)/z&=x\\cdot(y/z)",
+      "id": "mixed-associativity",
+      "lean_fragment": "∀ x y z, slash (dot x y) z = dot x (slash y z)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(x\\ast y)/z&=x\\cdot(y\\circ z)",
+      "id": "two-factorizations",
+      "lean_fragment": "∀ x y z, slash (star x y) z = dot x (circ y z)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Must there exist four binary operations",
+      "id": "universal-converse",
+      "lean_fragment": "∃ star circ slash dot : X → X → X",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "[x,y,z]=x\\cdot(y\\circ z)",
+      "id": "recover-given-solution",
+      "lean_fragment": "∀ x y z, t x y z = dot x (circ y z)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-dcabc41011fbe3dd76d8114f624e9d33de07df48",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target formalizes the universal converse of Proposition 9.10, including the same-carrier recovery condition.",
+      "credit": "In §9.3, p. 40, Bardakov, Chuzinov, Emel’yanenkov, Ivanov, Kozlovskaya and Leshkov define second tetrahedral 4-groupoids and ask the unnumbered converse of Proposition 9.10. Corollary 9.3 on p. 38 gives the elementary 2-solution identity. Proposition 9.11 gives the four operations under additional hypotheses, and Question 9.12 asks about recovery for that specific construction.",
+      "motivation": "The authors give a construction of elementary 2-solutions from a system of four binary operations. The converse asks whether this construction reaches every elementary 2-solution on its own carrier.",
+      "statement": "Let \\(X\\) be a set and write \\([x,y,z]\\) for a ternary operation on \\(X\\) such that \\(R(x,y,z)=(x,[x,y,z],z)\\) is an elementary 2-solution of the set-theoretic tetrahedron equation. Must there exist four binary operations \\(\\ast,\\circ,/,\\cdot\\) on \\(X\\) that make \\(X\\) a second tetrahedral 4-groupoid (\\(T_2\\)-groupoid) and recover this solution via\n\\[\n[x,y,z]=x\\cdot(y\\circ z)\\qquad(x,y,z\\in X)?\n\\]",
+      "title": "Do all elementary 2-solutions come from second tetrahedral 4-groupoids?"
+    },
+    "zh": {
+      "contribution": "Lean 陈述形式化命题 9.10 的逆问，要求在同一载集上恢复给定三元运算。",
+      "credit": "原题由 V. G. Bardakov、B. B. Chuzhinov、I. A. Emelyanenkov、M. E. Ivanov、T. A. Kozlovskaya 和 V. E. Leshkov 提出，见 arXiv:2206.08906v1 第 40 页命题 9.10 后。第 38 页推论 9.3 给出二类初等解恒等式。第 41 页命题 9.11 给出带附加假设的群胚构造，Question 9.12 追问该指定构造能否恢复原解。",
+      "motivation": "论文用四个二元运算构造二类初等解，并追问这一构造是否覆盖原集合上的每个二类初等解。",
+      "statement": "设 \\(X\\) 是一个集合，\\([x,y,z]\\) 是 \\(X\\) 上的三元运算，且 \\(R(x,y,z)=(x,[x,y,z],z)\\) 是集论四面体方程的二类初等解。\\(X\\) 上是否总存在四个二元运算 \\(\\ast,\\circ,/,\\cdot\\)，使 \\(X\\) 成为第二类四面体四元群胚（\\(T_2\\)-群胚），并通过下式恢复给定的解？\n\\[\n[x,y,z]=x\\cdot(y\\circ z)\\qquad(x,y,z\\in X).\n\\]",
+      "title": "每个二类初等解都来自第二类四面体四元群胚吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-023423-3A2A-BardakovT2GroupoidConverse",
+  "review_scope": {
+    "boundary_cases": "The identities are universal on X and allow the empty carrier. On an empty carrier the unique operations witness recovery, so it adds no obstruction.",
+    "correspondence": {
+      "conclusion": "Four total binary operations on the same X satisfy the five axioms and give t x y z = dot x (circ y z) for all x, y, z.",
+      "correspondence": "The Lean names star, circ, slash and dot track the four symbols in the order of the paper. The six variables in Corollary 9.3 are renamed in the hypothesis. Recovery of the map reduces to equality of its middle coordinate.",
+      "definitions": "The fixed manuscript gives a ternar, the second type of elementary tetrahedron solution, and a second tetrahedral 4-groupoid with its five identities.",
+      "hypotheses": "The ternary t must satisfy Equation (9.1.1). There is no prescribed carrier size, basepoint, bijectivity condition or inverse map.",
+      "reviewer": "site-review-YXrKIkg9TKr-G1FwJnzPbHyfuvN484tA462lFYeBal8",
+      "scope": "The target uses the converse of Proposition 9.10 on p. 40 at the arXiv v1 version. Proposition 9.11 on p. 41 supplies particular operations under additional hypotheses. Question 9.12 explicitly asks for recovery using those operations.",
+      "source_statement": "In §9.3, p. 40, Bardakov, Chuzinov, Emel’yanenkov, Ivanov, Kozlovskaya and Leshkov define second tetrahedral 4-groupoids and ask the unnumbered converse of Proposition 9.10. Corollary 9.3 on p. 38 gives the elementary 2-solution identity."
+    },
+    "dependencies": "The target imports Mathlib.Data.Bool.Basic. The mathematical correspondence uses Corollary 9.3 and the five defining identities above Proposition 9.10.",
+    "domains": "The Lean carrier is Type u. The input ternary operation and each of the four witness operations is total on the same carrier.",
+    "nonvacuity": "On a two-element carrier the solution t(x,y,z)=y+xz over F₂ satisfies Equation (9.1.1) and has three distinct x-slices with y,z fixed. Any circ(y,z) with values in X could give at most two such slices.",
+    "preparer": "site-publication-dcabc41011fbe3dd76d8114f624e9d33de07df48",
+    "reviewer": "site-review-YXrKIkg9TKr-G1FwJnzPbHyfuvN484tA462lFYeBal8",
+    "source_sha256": "f53fec3f68acde346194dd20394d1ff22744c9d603933dff210564cca28d9394",
+    "target_digest": "72dfd9baae2bf27fe229127379261105ae0affaf2b75bad073db455861ee0752"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "V. G. Bardakov",
+      "B. B. Chuzhinov",
+      "I. A. Emelyanenkov",
+      "M. E. Ivanov",
+      "T. A. Kozlovskaya",
+      "V. E. Leshkov"
+    ],
+    "locator": "arXiv:2206.08906v1, §9.3, p. 40, unnumbered question immediately after Proposition 9.10. The elementary 2-solution identity is in Corollary 9.3, Eq. (9.1.1), p. 38.",
+    "path": "README.md",
+    "prior_credit": "In Proposition 9.10, Bardakov et al. prove that every second tetrahedral 4-groupoid gives an elementary 2-solution. Under the hypotheses on a distinguished element and a unary map in Proposition 9.11, they prove that the four prescribed operations satisfy the groupoid axioms. Question 9.12 asks separately about recovery by those particular operations.",
+    "revision": "dcabc41011fbe3dd76d8114f624e9d33de07df48",
+    "sha256": "f53fec3f68acde346194dd20394d1ff22744c9d603933dff210564cca28d9394"
+  },
+  "source_digest": "f53fec3f68acde346194dd20394d1ff22744c9d603933dff210564cca28d9394",
+  "sources": {
+    "README.md": {
+      "sha256": "f53fec3f68acde346194dd20394d1ff22744c9d603933dff210564cca28d9394"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Bool.Basic\n\nuniverse u\n\n/-- The identity in arXiv:2206.08906v1, Corollary 9.3, for the middle\ncoordinate of an elementary solution of the tetrahedron equation. -/\ndef BardakovT2GroupoidConverse.IsElementary2Solution {X : Type u}\n    (t : X → X → X → X) : Prop :=\n  ∀ x y z a b c, t (t x y z) (t x a b) c = t x (t y a c) (t z b c)\n\n/-- The five axioms of a second tetrahedral 4-groupoid in §9.3. Here\n`slash` is the operation `/` and `dot` is the operation `.` in the paper. -/\ndef BardakovT2GroupoidConverse.IsT2Groupoid {X : Type u}\n    (star circ slash dot : X → X → X) : Prop :=\n  (∀ x y z, dot x (star y z) = star (dot x y) (dot x z)) ∧\n  (∀ x y z, slash (circ x y) z = circ (slash x z) (slash y z)) ∧\n  (∀ x y z w, circ (star x y) (star z w) = star (circ x z) (circ y w)) ∧\n  (∀ x y z, slash (dot x y) z = dot x (slash y z)) ∧\n  (∀ x y z, slash (star x y) z = dot x (circ y z))\n\n/-- The question after Proposition 9.10, read as the converse of its\nconstruction on the same carrier and for the given solution. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (X : Type u) (t : X → X → X → X),\n    BardakovT2GroupoidConverse.IsElementary2Solution t →\n    ∃ star circ slash dot : X → X → X,\n      BardakovT2GroupoidConverse.IsT2Groupoid star circ slash dot ∧\n        ∀ x y z, t x y z = dot x (circ y z)\n",
+    "state": "preparing",
+    "target_digest": "72dfd9baae2bf27fe229127379261105ae0affaf2b75bad073db455861ee0752"
+  },
+  "target_id": "proposition"
+}
